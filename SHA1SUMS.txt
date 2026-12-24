@@ -1,0 +1,13 @@
+Marionette Company (PS1) - English translation v1.0 - SHA-1 checksums
+
+The release download
+97a9b9367b5531eea99ca5efe0923cc4b7efbd53  MarionetteCompany-EN-v1.0.zip
+
+Files inside the zip
+d563732cabab2189ae21716b4c40bdce981a8ac2  MarionetteCompany-EN-v1.0.xdelta
+
+Your original files
+0cad9b255d5df62637417bd3b77df8e8ecf3021e  Marionette Company (Japan) (Track 01).bin
+
+After patching
+1bc557fad8d2acc63b1ac9f8cf6dcaf4fdaef8f1  Marionette Company (English) (Track 01).bin
