@@ -1,4 +1,4 @@
-# Installing Marionette Company, the English translation (v1.0)
+# Installing Marionette Company, the English translation (v1.0.1)
 
 The download contains only the changes to the game's files, not the game. You need your own copy of
 **Marionette Company (Japan)** (SLPS-02058), the Redump version.
@@ -20,7 +20,7 @@ The download contains only the changes to the game's files, not the game. You ne
 
 | File | What it is |
 |---|---|
-| `MarionetteCompany-EN-v1.0.xdelta` | The patch |
+| `MarionetteCompany-EN-v1.0.1.xdelta` | The patch |
 | `Marionette Company (English).cue` | Goes next to the patched file |
 | `README.txt` | The release notes, with these steps |
 
@@ -29,21 +29,21 @@ The download contains only the changes to the game's files, not the game. You ne
 ### With Delta Patcher
 
 1. Original file = your `Marionette Company (Japan) (Track 01).bin`
-2. XDelta patch = `MarionetteCompany-EN-v1.0.xdelta`
+2. XDelta patch = `MarionetteCompany-EN-v1.0.1.xdelta`
 3. Tick "Backup original file" in the settings, then Apply patch.
 4. Rename the patched file to `Marionette Company (English) (Track 01).bin`.
 
 ### With the command line
 
 ```
-xdelta3 -d -s "Marionette Company (Japan) (Track 01).bin" "MarionetteCompany-EN-v1.0.xdelta" "Marionette Company (English) (Track 01).bin"
+xdelta3 -d -s "Marionette Company (Japan) (Track 01).bin" "MarionetteCompany-EN-v1.0.1.xdelta" "Marionette Company (English) (Track 01).bin"
 ```
 
 To check the result, the patched file must be:
 
 | File | Size | SHA-1 |
 |---|---|---|
-| `Marionette Company (English) (Track 01).bin` | 603,285,648 bytes | `1bc557fad8d2acc63b1ac9f8cf6dcaf4fdaef8f1` |
+| `Marionette Company (English) (Track 01).bin` | 603,285,648 bytes | `959e89a9167383e13376174711992d70ff5778ea` |
 
 ## After patching
 

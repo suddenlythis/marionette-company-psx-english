@@ -1,4 +1,4 @@
-# Marionette Company (PS1) English translation v1.0
+# Marionette Company (PS1) English translation v1.0.1
 
 An unofficial fan translation patch for **Marionette Company** (Marionette Company / マリオネットカンパニー).
 It contains only the changes to the game's files, not the game. You need your own copy of
@@ -8,7 +8,7 @@ Marionette Company is a simulation game from Micro Cabin, released in Japan in 1
 
 The hero is a 24-year-old office worker who lives alone in Fujimi and gave up on becoming a marionette engineer long ago. One rainy evening in Kousa he finds a stray marionette in a cardboard box. She has no memories and nobody knows where she came from. With the help of Yuuki, his late mother's best friend and an engineer herself, he rebuilds her and takes her home. From October to the end of March he works by day, builds parts in his lab at night, and talks with her in the living room. What she becomes depends on the time he gives her.
 
-**[Download the patch (v1.0)](https://github.com/suddenlythis/marionette-company-psx-english/releases/tag/v1.0)**
+**[Download the patch (v1.0.1)](https://github.com/suddenlythis/marionette-company-psx-english/releases/tag/v1.0.1)**
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
 
 <p align="center">
@@ -17,7 +17,7 @@ The hero is a 24-year-old office worker who lives alone in Fujimi and gave up on
 
 ## Progress
 
-Version 1.0: the whole game in English, from the prologue and every event to the Communication talks, the menus, the Lab, the shops, the calendar and the text card in the opening movie.
+Version 1.0.1: the whole game in English, from the prologue and every event to the Communication talks, the menus, the Lab, the shops, the calendar and the text card in the opening movie.
 
 | Area | Status | Details |
 |---|---|---|
@@ -113,6 +113,7 @@ If you find a problem, please open an issue and say where in the game it happene
 
 | Version | Date | Notes |
 |---|---|---|
+| v1.0.1 | 2026-12-29 | Fixes the game hanging at boot in Beetle PSX HW in RetroArch. v1.0 works fine in other emulators such as DuckStation but was not working in Beetle PSX HW. The title screen credit now reads v1.0.1. |
 | v1.0 | 2026-12-24 | First release. The whole game in English, with the pictures with text redrawn and the text card in the opening movie in English. |
 
 ---
